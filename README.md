@@ -14,5 +14,5 @@ I'm passionate about the intersection between **software engineering, real-time 
 * **3D & Film:** Unreal Engine, Real-time Graphics, Virtual Production, VFX
 
 ### 📫 Connect with me
-* **LinkedIn:** [Miguel Peña Villalba](https://www.linkedin.com/in/miguel-peña-villalba-991a94390)
+* **LinkedIn:** [Miguel Peña Villalba](https://www.linkedin.com/in/miguipv/)
 * **Email:** `miguelpv.dev@gmail.com`
